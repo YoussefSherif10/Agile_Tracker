@@ -81,4 +81,4 @@ end
 
 gem "rack-cors", require: "rack/cors"
 
-gem "tailwindcss-rails", "~> 4.3"
+gem "tailwindcss-rails", "~> 4.4"
